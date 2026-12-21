@@ -1,4 +1,15 @@
 {
+  "sba::유형 : 기업 2027년 서울어워드 우수제품 모집 (1차) 담당부서 : 글로벌커머스팀 담당자 : 서지윤 전화번호 : 02-2657-5805": {
+    "source_id": "sba",
+    "source_name": "SBA 서울경제진흥원",
+    "tier": 4,
+    "title": "유형 : 기업 2027년 서울어워드 우수제품 모집 (1차) 담당부서 : 글로벌커머스팀 담당자 : 서지윤 전화번호 : 02-2657-5805",
+    "url": "https://www.sba.seoul.kr/Pages/BusinessApply/OngoingList.aspx",
+    "posted_date": "2026-12-21",
+    "category": "모집공고 (기업)",
+    "date_basis": "",
+    "_first_seen": "2026-12-21"
+  },
   "bizinfo::2027년 벤처나라제품 지정 신청 공고": {
     "source_id": "bizinfo",
     "source_name": "기업마당",
@@ -614,6 +625,17 @@
     "category": "수출",
     "date_basis": "",
     "_first_seen": "2026-12-17"
+  },
+  "bizinfo::[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 수정 공고(글로벌 액셀러레이팅 지원사업)": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 수정 공고(글로벌 액셀러레이팅 지원사업)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128431",
+    "posted_date": "2026-12-16",
+    "category": "수출",
+    "date_basis": "",
+    "_first_seen": "2026-12-21"
   },
   "kiria::2026년도 「베트남 글로벌 로봇센터(GRC) 구축사업 1차」 지원과제 모집 공고": {
     "source_id": "kiria",
@@ -5474,28 +5496,6 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127971",
     "posted_date": "2026-11-17",
     "category": "금융",
-    "date_basis": "",
-    "_first_seen": "2026-11-18"
-  },
-  "bizinfo::[경남] 남해군 2027년 수산자원보호 직접지불금 신청 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 남해군 2027년 수산자원보호 직접지불금 신청 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127970",
-    "posted_date": "2026-11-17",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-18"
-  },
-  "bizinfo::[경남] 거제시 사회적경제기업 홍보 영상 제작 지원사업 참가자 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 거제시 사회적경제기업 홍보 영상 제작 지원사업 참가자 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127969",
-    "posted_date": "2026-11-17",
-    "category": "내수",
     "date_basis": "",
     "_first_seen": "2026-11-18"
   }
