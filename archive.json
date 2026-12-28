@@ -1,4 +1,15 @@
 {
+  "sba::유형 : 기업 포스트새싹 취업지원 사업 모집공고 담당부서 : 교육1팀 담당자 : 임재규 전화번호 : 02-3667-7302": {
+    "source_id": "sba",
+    "source_name": "SBA 서울경제진흥원",
+    "tier": 4,
+    "title": "유형 : 기업 포스트새싹 취업지원 사업 모집공고 담당부서 : 교육1팀 담당자 : 임재규 전화번호 : 02-3667-7302",
+    "url": "https://www.sba.seoul.kr/Pages/BusinessApply/OngoingList.aspx",
+    "posted_date": "2026-12-28",
+    "category": "모집공고 (기업)",
+    "date_basis": "",
+    "_first_seen": "2026-12-28"
+  },
   "bizinfo::2026년 3차 AI 기반 분산에너지 특화지역 지원 사업 공고": {
     "source_id": "bizinfo",
     "source_name": "기업마당",
@@ -5485,17 +5496,6 @@
     "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053",
     "posted_date": "2026-11-20",
     "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::첨단 GPU 활용 지원 사업 베타서비스 참여자 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "첨단 GPU 활용 지원 사업 베타서비스 참여자 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128052",
-    "posted_date": "2026-11-20",
-    "category": "기술",
     "date_basis": "",
     "_first_seen": "2026-11-21"
   }
