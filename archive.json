@@ -1,4 +1,15 @@
 {
+  "kiria::휴머노이드 로봇 안전가이드 제1판 배포": {
+    "source_id": "kiria",
+    "source_name": "한국로봇산업진흥원",
+    "tier": 2,
+    "title": "휴머노이드 로봇 안전가이드 제1판 배포",
+    "url": "https://www.kiria.org/portal/info/portalInfoNotiList.do",
+    "posted_date": "2026-12-29",
+    "category": "공지사항",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
   "sba::유형 : 기업 포스트새싹 취업지원 사업 모집공고 담당부서 : 교육1팀 담당자 : 임재규 전화번호 : 02-3667-7302": {
     "source_id": "sba",
     "source_name": "SBA 서울경제진흥원",
@@ -9,6 +20,226 @@
     "category": "모집공고 (기업)",
     "date_basis": "",
     "_first_seen": "2026-12-28"
+  },
+  "bizinfo::[서울ㆍ경기ㆍ인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[서울ㆍ경기ㆍ인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128562",
+    "posted_date": "2026-12-28",
+    "category": "인력",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[경북] 2027년 중소기업 정부기술개발공모사업 선정지원 참여기업 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[경북] 2027년 중소기업 정부기술개발공모사업 선정지원 참여기업 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128561",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 현장실습 훈련(시니어인턴십) 참여기업 모집 공고(에스테이트)": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 현장실습 훈련(시니어인턴십) 참여기업 모집 공고(에스테이트)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128560",
+    "posted_date": "2026-12-28",
+    "category": "인력",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 AI 기반 항만 안전관리 플랫폼 개발 신규과제 선정계획 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 AI 기반 항만 안전관리 플랫폼 개발 신규과제 선정계획 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128559",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 글로벌 수출스타)": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 수출지원기반활용사업 참여기업 모집 공고(산업통상부 글로벌 수출스타)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128558",
+    "posted_date": "2026-12-28",
+    "category": "수출",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 모두의 창업 프로젝트 멘토기관 모집 수정 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 모두의 창업 프로젝트 멘토기관 모집 수정 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128557",
+    "posted_date": "2026-12-28",
+    "category": "경영",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[전남광주] 2027년 행안부형 마을기업 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[전남광주] 2027년 행안부형 마을기업 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128556",
+    "posted_date": "2026-12-28",
+    "category": "경영",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 현장실습 훈련(시니어인턴십) 세대통합형 참여기업 모집 공고(아이피시)": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 현장실습 훈련(시니어인턴십) 세대통합형 참여기업 모집 공고(아이피시)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128555",
+    "posted_date": "2026-12-28",
+    "category": "인력",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 자동차ㆍ조선산업 발전 유공(자동차산업) 포상 연장 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 자동차ㆍ조선산업 발전 유공(자동차산업) 포상 연장 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128553",
+    "posted_date": "2026-12-28",
+    "category": "경영",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 착수 민ㆍ군겸용기술개발사업 주관연구개발기관 선정 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 착수 민ㆍ군겸용기술개발사업 주관연구개발기관 선정 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128552",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[강원] 2027년 청년농업인 자립형 스마트팜 지원사업 사업대상자 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[강원] 2027년 청년농업인 자립형 스마트팜 지원사업 사업대상자 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128551",
+    "posted_date": "2026-12-28",
+    "category": "창업",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[경기] 2027년 예비마을기업 지정 연장(변경) 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[경기] 2027년 예비마을기업 지정 연장(변경) 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128550",
+    "posted_date": "2026-12-28",
+    "category": "경영",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[경남] 2027년 특구사업자 책임보험 지원 프로그램 모집 공고(경남 생활 밀착형 수소모빌리티 규제자유특구)": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[경남] 2027년 특구사업자 책임보험 지원 프로그램 모집 공고(경남 생활 밀착형 수소모빌리티 규제자유특구)",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128549",
+    "posted_date": "2026-12-28",
+    "category": "금융",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[경남] 2026년 소상공인 상생보험 지원사업(경남 민생회복대출 안심보험) 가입 희망자 모집 변경 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[경남] 2026년 소상공인 상생보험 지원사업(경남 민생회복대출 안심보험) 가입 희망자 모집 변경 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128548",
+    "posted_date": "2026-12-28",
+    "category": "경영",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::[충북] 2027년 중소기업육성자금 융자(이차보전) 지원계획 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[충북] 2027년 중소기업육성자금 융자(이차보전) 지원계획 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128547",
+    "posted_date": "2026-12-28",
+    "category": "금융",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 중국 베이징 공작기계 전시회(CIMT 2027) 한국관 참가기업 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 중국 베이징 공작기계 전시회(CIMT 2027) 한국관 참가기업 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128546",
+    "posted_date": "2026-12-28",
+    "category": "수출",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 물기술 사업화 지원사업(도약기) 모집 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 물기술 사업화 지원사업(도약기) 모집 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128545",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 1차 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 공모": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 1차 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 공모",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128544",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 1차 바이오ㆍ의료기술개발 사업 신규과제 수정 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 1차 바이오ㆍ의료기술개발 사업 신규과제 수정 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128543",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
+  },
+  "bizinfo::2027년 1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "2027년 1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128542",
+    "posted_date": "2026-12-28",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
   },
   "bizinfo::2026년 3차 AI 기반 분산에너지 특화지역 지원 사업 공고": {
     "source_id": "bizinfo",
@@ -878,6 +1109,17 @@
     "category": "공지사항",
     "date_basis": "",
     "_first_seen": "2026-12-22"
+  },
+  "bizinfo::[전북] 4극3특 과학기술혁신지원사업 오픈이노베이션 랩 국내외 BM 수립 및 IR 고도화 지원 참여기업 모집 수정 공고": {
+    "source_id": "bizinfo",
+    "source_name": "기업마당",
+    "tier": 1,
+    "title": "[전북] 4극3특 과학기술혁신지원사업 오픈이노베이션 랩 국내외 BM 수립 및 IR 고도화 지원 참여기업 모집 수정 공고",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128478",
+    "posted_date": "2026-12-21",
+    "category": "기술",
+    "date_basis": "",
+    "_first_seen": "2026-12-29"
   },
   "bizinfo::2027년 벤처나라제품 지정 신청 공고": {
     "source_id": "bizinfo",
@@ -5256,247 +5498,5 @@
     "category": "창업",
     "date_basis": "",
     "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2027년 마이데이터 중계 인프라 운영 지원사업 공모": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075",
-    "posted_date": "2026-11-23",
-    "category": "기술",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::[전북] 2027년 안전한 양식장 인증 참여어가 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[전북] 2027년 안전한 양식장 인증 참여어가 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128073",
-    "posted_date": "2026-11-23",
-    "category": "기술",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2027년 소재ㆍ부품ㆍ장비 양산성능평가 지원사업 총괄주관연구개발기관 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2027년 소재ㆍ부품ㆍ장비 양산성능평가 지원사업 총괄주관연구개발기관 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128072",
-    "posted_date": "2026-11-23",
-    "category": "기술",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::[경기] 화성시 서해안 관광벨트 주차장 내  푸드트럭 영업자 모집 재공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경기] 화성시 서해안 관광벨트 주차장 내  푸드트럭 영업자 모집 재공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128071",
-    "posted_date": "2026-11-23",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128069",
-    "posted_date": "2026-11-23",
-    "category": "기술",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::[충북] 2026년 수출기업 수출24(해외시장조사) 및 지사화 지원 참가기업 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[충북] 2026년 수출기업 수출24(해외시장조사) 및 지사화 지원 참가기업 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128068",
-    "posted_date": "2026-11-23",
-    "category": "수출",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::[전남광주] 2026년 6차 광주권역 사회연대경제 청년 일경험사업 시범사업 참여기업 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[전남광주] 2026년 6차 광주권역 사회연대경제 청년 일경험사업 시범사업 참여기업 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128067",
-    "posted_date": "2026-11-23",
-    "category": "인력",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2026년 제주 콘텐츠 물류비 지원 사업 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2026년 제주 콘텐츠 물류비 지원 사업 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128066",
-    "posted_date": "2026-11-23",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2026년 문화기술 활용 콘텐츠개발ㆍ실증지원사업(글로벌 협력) 사업 공고(아시아문화기술실증센터 운영기반구축)": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2026년 문화기술 활용 콘텐츠개발ㆍ실증지원사업(글로벌 협력) 사업 공고(아시아문화기술실증센터 운영기반구축)",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128065",
-    "posted_date": "2026-11-23",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128064",
-    "posted_date": "2026-11-23",
-    "category": "수출",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::[충남] 2026년 브랜드 발견전 아직 몰랐던 좋은 브랜드를 만나는 시간 참가기업 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[충남] 2026년 브랜드 발견전 아직 몰랐던 좋은 브랜드를 만나는 시간 참가기업 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128063",
-    "posted_date": "2026-11-23",
-    "category": "내수",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "kiria::로봇 서비스 가상환경 구현 설계 장비 구매": {
-    "source_id": "kiria",
-    "source_name": "한국로봇산업진흥원",
-    "tier": 2,
-    "title": "로봇 서비스 가상환경 구현 설계 장비 구매",
-    "url": "https://www.kiria.org/portal/info/portalInfoTenderList.do",
-    "posted_date": "2026-11-23",
-    "category": "입찰공고",
-    "date_basis": "",
-    "_first_seen": "2026-11-24"
-  },
-  "bizinfo::2026년 중소기업 장기재직 포상 지원 계획 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2026년 중소기업 장기재직 포상 지원 계획 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128062",
-    "posted_date": "2026-11-20",
-    "category": "인력",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 산청군 일반음식점 우수업소 지정 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 산청군 일반음식점 우수업소 지정 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128061",
-    "posted_date": "2026-11-20",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 남해군 2027년 청년 어촌정착 지원사업 신청 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 남해군 2027년 청년 어촌정착 지원사업 신청 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128060",
-    "posted_date": "2026-11-20",
-    "category": "창업",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 창녕군 2027년 청년어업인 영어 정착지원 신청 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 창녕군 2027년 청년어업인 영어 정착지원 신청 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128059",
-    "posted_date": "2026-11-20",
-    "category": "창업",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 함안군 2027년 과수 고품질 시설현대화사업 신청 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 함안군 2027년 과수 고품질 시설현대화사업 신청 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128058",
-    "posted_date": "2026-11-20",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 김해시 2026년 3차 우리동네 맑은공기 패키지 지원사업 참여 사업자 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 김해시 2026년 3차 우리동네 맑은공기 패키지 지원사업 참여 사업자 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128057",
-    "posted_date": "2026-11-20",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경남] 통영시 2027년 청년어촌정착지원사업 신청 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경남] 통영시 2027년 청년어촌정착지원사업 신청 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128056",
-    "posted_date": "2026-11-20",
-    "category": "창업",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::2026년 소방산업체 시제품 및 인증시료 운송비 지원사업 참가업체 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "2026년 소방산업체 시제품 및 인증시료 운송비 지원사업 참가업체 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128055",
-    "posted_date": "2026-11-20",
-    "category": "수출",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[경기] 한국무역보험공사(KSURE) 연계 수출보험 단체가입 지원 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[경기] 한국무역보험공사(KSURE) 연계 수출보험 단체가입 지원 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128054",
-    "posted_date": "2026-11-20",
-    "category": "금융",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
-  },
-  "bizinfo::[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고": {
-    "source_id": "bizinfo",
-    "source_name": "기업마당",
-    "tier": 1,
-    "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053",
-    "posted_date": "2026-11-20",
-    "category": "경영",
-    "date_basis": "",
-    "_first_seen": "2026-11-21"
   }
 }
